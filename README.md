@@ -54,6 +54,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-11-30** · **[nexu-io/opengame (4,100★ in <7 days)](https://github.com/nexu-io/opengame)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-11-30** · **[gary23w/f-ck_data_brokers (3,286★ in <7 days)](https://github.com/gary23w/f-ck_data_brokers)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-01** · **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** — Ultra-minimal LLM inference written directly in assembly (4,000+ ★ in <7 days)
 - **2026-12-01** · **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** — Universal swarm-intelligence prediction engine (87,100+ ★) · [Full Architecture Breakdown on Dev.to](https://dev.to/vlad61758eng/inside-mirofish-87k-how-an-open-source-swarm-of-ai-agents-simulates-future-events-28n5)
 - **2026-12-01** · **[enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)** — 369 free n8n AI automation JSON workflows · [2026 Builder Stack Guide](https://dev.to/vlad61758eng/the-2026-open-source-ai-builder-stack-claude-code-rulesets-369-free-n8n-workflows-1d1)
