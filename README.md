@@ -1,0 +1,67 @@
+# ⚡ Awesome Free AI Agents, Claude Code & Automation Stack (2026)
+
+[![Live Daily Drops](https://img.shields.io/badge/Telegram-VibeNode%20AI%20Live%20Drops-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/vibenode_ai)
+[![Dev.to Deep Dives](https://img.shields.io/badge/Dev.to-Engineering%20Teardowns-0A0A0A?style=for-the-badge&logo=devdotto)](https://dev.to/vlad61758eng)
+[![Bluesky](https://img.shields.io/badge/Bluesky-Breaking%20AI%20Radar-0085FF?style=for-the-badge&logo=bluesky)](https://bsky.app/profile/vlad61758.bsky.social)
+[![License: MIT](https://img.shields.io/badge/Cost-%240%20Open--Source-10B981?style=for-the-badge)](#)
+
+> **Stop paying $200/month for closed AI wrappers.**
+> This repository is updated **automatically every day** with verified, high-signal open-source AI agent frameworks, Claude Code rulesets, free LLM gateways, forecasting engines, and ready-to-import n8n JSON workflows.
+>
+> ⚡ **Want new viral GitHub AI drops in real time (before they hit X/Reddit)?**
+> 👉 **[Join VibeNode AI on Telegram (`@vibenode_ai`)](https://t.me/vibenode_ai)**
+
+---
+
+## 🔥 Featured 2026 Open-Source AI Stack
+
+| Project | Category | Why It Matters | Link |
+|---|---|---|---|
+| **Claude Code** | Coding Agent | Official terminal coding agent that reads full repos, edits surgically, and runs tests | [anthropics/claude-code](https://github.com/anthropics/claude-code) |
+| **Awesome Claude Code** | Skills & Hooks | 230+ community-vetted hooks, slash commands, MCP setups & agent workflows | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) |
+| **Karpathy Coding Rules** | `CLAUDE.md` | Drop-in engineering ruleset that eliminates AI over-engineering & silent regressions | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) |
+| **369 Free n8n Templates** | Automation | Ready-to-import JSON workflows for Telegram bots, scrapers, RAG & AI agents | [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) |
+| **MiroFish (87k+ ★)** | Swarm Forecasting | Spawns thousands of memory-backed AI agents in a social graph to simulate future scenarios | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) |
+| **Chronos Forecasting** | Time-Series AI | Amazon Science pretrained probabilistic time-series forecasting foundation models | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) |
+| **Short Video Maker** | Media Pipeline | Automated open-source vertical 9:16 video rendering pipeline | [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) |
+
+---
+
+## 🛠️ Copy-Paste Quick Wins (60 Seconds)
+
+### 1. The 3-Rule `CLAUDE.md` That Cuts AI Coding Bugs by 80%
+Drop this into your project root as `CLAUDE.md`:
+```markdown
+1. Think before coding: state assumptions explicitly and ask when requirements are ambiguous.
+2. Surgical edits only: modify ONLY the exact lines needed — never silently rewrite unrelated code.
+3. Verify every edit: run a real test, linter, or build check before marking any task complete.
+```
+
+### 2. Run Claude Code Past the Usage Limit via Local Free Gateway (`:3001`)
+Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggregating free tiers (Gemini, Groq, Cerebras, OpenRouter, Nvidia NIM):
+```json
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://localhost:3001/v1",
+    "ANTHROPIC_AUTH_TOKEN": "your-local-unified-key"
+  }
+}
+```
+*(Full walkthrough & free model list inside **[VibeNode AI on Telegram](https://t.me/vibenode_ai)** — search `#freellm`!)*
+
+---
+
+## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
+
+<!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-01** · **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** — Ultra-minimal LLM inference written directly in assembly (4,000+ ★ in <7 days)
+- **2026-12-01** · **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** — Universal swarm-intelligence prediction engine (87,100+ ★) · [Full Architecture Breakdown on Dev.to](https://dev.to/vlad61758eng/inside-mirofish-87k-how-an-open-source-swarm-of-ai-agents-simulates-future-events-28n5)
+- **2026-12-01** · **[enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)** — 369 free n8n AI automation JSON workflows · [2026 Builder Stack Guide](https://dev.to/vlad61758eng/the-2026-open-source-ai-builder-stack-claude-code-rulesets-369-free-n8n-workflows-1d1)
+<!-- VIBENODE_AUTO_DROPS_END -->
+
+---
+
+## ⭐ Star This Repo & Get Live Alerts
+If this saved you hours or $200/month in subscriptions:
+1. Hit **⭐ Star** on this repository to bookmark the daily updates.
+2. Join **[VibeNode AI on Telegram (`https://t.me/vibenode_ai`)](https://t.me/vibenode_ai)** for instant breaking repo drops, architecture cards, and free workflow packs.
