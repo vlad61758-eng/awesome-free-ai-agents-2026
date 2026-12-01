@@ -54,6 +54,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-01** · **[Luna44493/dwarf-fortress-tools (1,218★ in <7 days)](https://github.com/Luna44493/dwarf-fortress-tools)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-01** · **[Root0ne/gguf-radar (567★ in <7 days)](https://github.com/Root0ne/gguf-radar)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-01** · **[sol1560/Captae (1,522★ in <7 days)](https://github.com/sol1560/Captae)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-01** · **[loop474/league-of-legends-client-toolkit (849★ in <7 days)](https://github.com/loop474/league-of-legends-client-toolkit)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-11-30** · **[nexu-io/opengame (4,100★ in <7 days)](https://github.com/nexu-io/opengame)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
