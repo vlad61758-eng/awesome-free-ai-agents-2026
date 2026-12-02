@@ -54,6 +54,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-02** · **[Claude Code Release: v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-02** · **[Claude Code Release: v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[mays69426/oobabooga-webui (497★ in <7 days)](https://github.com/mays69426/oobabooga-webui)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[itsthecsguy/ratchet (334★ in <7 days)](https://github.com/itsthecsguy/ratchet)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[sherwinvishesh/clara (559★ in <7 days)](https://github.com/sherwinvishesh/clara)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
