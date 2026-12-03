@@ -54,6 +54,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-03** · **[trungturan2/bricscad-v24-platinum (328★ in <7 days)](https://github.com/trungturan2/bricscad-v24-platinum)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-03** · **[matheusmongarde/zapflow (295★ in <7 days)](https://github.com/matheusmongarde/zapflow)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[wrong-nebula/forma (834★ in <7 days)](https://github.com/wrong-nebula/forma)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[lumtekvn/lumreels (352★ in <7 days)](https://github.com/lumtekvn/lumreels)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[Ollama Release: v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
