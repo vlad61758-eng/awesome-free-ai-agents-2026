@@ -1,5 +1,7 @@
 # ⚡ Awesome Free AI Agents, Claude Code & Automation Stack (2026)
 
+> ⚡ **Want to see what we build?** Test **[8 Live Interactive Demos (Telegram Mini Apps, AI Bots, Scrapers & Websites)](https://vlad61758-eng.github.io/vibenode-demos/)** — and join **[VibeNode AI on Telegram](https://t.me/vibenode_ai)** (custom turnkey builds: [@vlad256bak](https://t.me/vlad256bak)).
+
 [![Live Daily Drops](https://img.shields.io/badge/Telegram-VibeNode%20AI%20Live%20Drops-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/vibenode_ai)
 [![Dev.to Deep Dives](https://img.shields.io/badge/Dev.to-Engineering%20Teardowns-0A0A0A?style=for-the-badge&logo=devdotto)](https://dev.to/vlad61758eng)
 [![Bluesky](https://img.shields.io/badge/Bluesky-Breaking%20AI%20Radar-0085FF?style=for-the-badge&logo=bluesky)](https://bsky.app/profile/vlad61758.bsky.social)
