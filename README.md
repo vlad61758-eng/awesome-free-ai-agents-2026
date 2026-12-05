@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-05** · **[ComfyUI Release: v0.47.3](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-05** · **[OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[Ollama Release: v0.40.22-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[rinbayconra1977/mit-institute-free-ai-api (438★ in <7 days)](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-02** · **[itsthecsguy/ratchet (334★ in <7 days)](https://github.com/itsthecsguy/ratchet)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[sherwinvishesh/clara (559★ in <7 days)](https://github.com/sherwinvishesh/clara)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[mocasus/unprompted (504★ in <7 days)](https://github.com/mocasus/unprompted)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-01** · **[uplandmiller/claude-code-cli-studio-x64 (509★ in <7 days)](https://github.com/uplandmiller/claude-code-cli-studio-x64)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-01** · **[Claude Code Release: v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
