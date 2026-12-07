@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-07** · **[sidharthrajaram/walle (527★ in <7 days)](https://github.com/sidharthrajaram/walle)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-07** · **[Claude Code Release: v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-07** · **[wrong-nebula/sculta (12,342★ in <7 days)](https://github.com/wrong-nebula/sculta)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-07** · **[EL4CTEO/rust-blender-mcp (523★ in <7 days)](https://github.com/EL4CTEO/rust-blender-mcp)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-06** · **[HKUDS/Game-Anything (491★ in <7 days)](https://github.com/HKUDS/Game-Anything)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-02** · **[Ollama Release: v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[n8n Release: v2](https://github.com/n8n-io/n8n/releases/tag/v2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[n8n Release: v1: :rocket: Release 1.123.103 (#46011)](https://github.com/n8n-io/n8n/releases/tag/v1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-02** · **[Claude Code Release: v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-02** · **[Claude Code Release: v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
