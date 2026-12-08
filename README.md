@@ -56,6 +56,7 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-08** · **[Claude Code Release: v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[ComfyUI Release: v0.47.5](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[Ollama Release: v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[QwinkleTee/fastsh (677★ in <7 days)](https://github.com/QwinkleTee/fastsh)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -95,7 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-03** · **[n8n@3.4.3](https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[StarKnightt/golden-line (259★ in <7 days)](https://github.com/StarKnightt/golden-line)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[n8n@3.5.2](https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-03** · **[xuliang2024/wechat-notify-agent (258★ in <7 days)](https://github.com/xuliang2024/wechat-notify-agent)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
