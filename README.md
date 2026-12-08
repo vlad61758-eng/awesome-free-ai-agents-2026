@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-08** · **[n8n@3.6.0](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-08** · **[n8n Release: beta](https://github.com/n8n-io/n8n/releases/tag/beta)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[ComfyUI Release: v0.47.4](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[n8n Release: v1: :rocket: Release 1.123.104 (#46547)](https://github.com/n8n-io/n8n/releases/tag/v1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[n8n Release: stable](https://github.com/n8n-io/n8n/releases/tag/stable)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-03** · **[Claude Code Release: v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[trungturan2/bricscad-v24-platinum (328★ in <7 days)](https://github.com/trungturan2/bricscad-v24-platinum)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-03** · **[matheusmongarde/zapflow (295★ in <7 days)](https://github.com/matheusmongarde/zapflow)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-03** · **[wrong-nebula/forma (834★ in <7 days)](https://github.com/wrong-nebula/forma)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-03** · **[lumtekvn/lumreels (352★ in <7 days)](https://github.com/lumtekvn/lumreels)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
