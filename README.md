@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-08** · **[sai2fast/zword (451★ in <7 days)](https://github.com/sai2fast/zword)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-08** · **[n8n Release: v2](https://github.com/n8n-io/n8n/releases/tag/v2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[liebridunin1973/meshmuse (411★ in <7 days)](https://github.com/liebridunin1973/meshmuse)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-08** · **[aporiafox/AI-Xue (397★ in <7 days)](https://github.com/aporiafox/AI-Xue)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-07** · **[sidharthrajaram/walle (527★ in <7 days)](https://github.com/sidharthrajaram/walle)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-02** · **[Ollama Release: v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[ComfyUI Release: v0.47.1](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-02** · **[Ollama Release: v0.40.20-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-02** · **[n8n Release: stable](https://github.com/n8n-io/n8n/releases/tag/stable)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-02** · **[Ollama Release: v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
