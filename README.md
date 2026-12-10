@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-10** · **[Claude Code Release: v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-10** · **[ComfyUI Release: v0.48.2](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-10** · **[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-10** · **[Misakago/langcore-live2d-studio (826★ in <7 days)](https://github.com/Misakago/langcore-live2d-studio)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-10** · **[ComfyUI Release: v0.48.1](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-04** · **[ComfyUI Release: v0.47.2](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-04** · **[ComfyUI Release: v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-04** · **[Claude Code Release: v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-04** · **[Ollama Release: v0.40.21-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-04** · **[sarvarbekabdupattoyev/dictator-win (569★ in <7 days)](https://github.com/sarvarbekabdupattoyev/dictator-win)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
