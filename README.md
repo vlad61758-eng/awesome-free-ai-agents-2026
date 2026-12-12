@@ -56,6 +56,7 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-12** · **[erkamyaman/sleepytoken (940★ in <7 days)](https://github.com/erkamyaman/sleepytoken)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-11** · **[Claude Code Release: v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-11** · **[Ollama Release: v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-11** · **[Covex-Code/covex-neuron (3,091★ in <7 days)](https://github.com/Covex-Code/covex-neuron)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -95,7 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-05** · **[Ollama Release: v0.40.22-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[rinbayconra1977/mit-institute-free-ai-api (438★ in <7 days)](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[openai/mcpfs (393★ in <7 days)](https://github.com/openai/mcpfs)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-05** · **[DimitriFourny/vibeOS (335★ in <7 days)](https://github.com/DimitriFourny/vibeOS)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
