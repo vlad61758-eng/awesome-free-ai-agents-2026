@@ -56,6 +56,8 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 ## 🚀 Daily Breakout Radar Log (Auto-Updated 24/7)
 
 <!-- VIBENODE_AUTO_DROPS_START -->
+- **2026-12-13** · **[maobao-ai/banana3-25d-parallax (1,035★ in <7 days)](https://github.com/maobao-ai/banana3-25d-parallax)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
+- **2026-12-13** · **[51bodila/awesome-chatgpt-trading (918★ in <7 days)](https://github.com/51bodila/awesome-chatgpt-trading)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-12** · **[OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-12** · **[OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-12** · **[erkamyaman/sleepytoken (940★ in <7 days)](https://github.com/erkamyaman/sleepytoken)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
@@ -94,8 +96,6 @@ Point Claude Code at a local unified OpenAI/Anthropic-compatible gateway aggrega
 - **2026-12-06** · **[Donglai-Wang/scholar-board (441★ in <7 days)](https://github.com/Donglai-Wang/scholar-board)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[ComfyUI Release: v0.47.3](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 - **2026-12-05** · **[OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-05** · **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
-- **2026-12-05** · **[Ollama Release: v0.40.22-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0)** — Discovered by VibeNode AI 24/7 Radar ([Live Telegram Drops](https://t.me/vibenode_ai))
 <!-- VIBENODE_AUTO_DROPS_END -->
 
 ---
